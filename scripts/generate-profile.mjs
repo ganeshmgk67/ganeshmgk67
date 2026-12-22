@@ -29,7 +29,7 @@ const contributions = await request('https://api.github.com/graphql', {
       user(login: $login) {
         contributionsCollection(from: $from, to: $to) {
           totalCommitContributions totalPullRequestContributions totalIssueContributions
-          contributionCalendar {
+          contributionCalendar { totalContributions
             weeks { contributionDays { contributionCount date } }
           }
         }
@@ -65,6 +65,12 @@ const projects = preferredProjects.map((name) => publicRepos.find((repo) => repo
 const weeks = collection.contributionCalendar.weeks.slice(-52);
 const days = weeks.flatMap((week) => week.contributionDays);
 const maxContribution = Math.max(1, ...days.map((day) => day.contributionCount));
+let longestStreak = 0;
+let activeStreak = 0;
+for (const day of days) {
+  activeStreak = day.contributionCount ? activeStreak + 1 : 0;
+  longestStreak = Math.max(longestStreak, activeStreak);
+}
 const updated = today.toISOString().slice(0, 10);
 
 const esc = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
@@ -138,7 +144,7 @@ function render(themeName, colors) {
     }
   }
   txt(58, 1150, 'Mon', 10, colors.muted); txt(58, 1192, 'Wed', 10, colors.muted); txt(58, 1234, 'Fri', 10, colors.muted);
-  txt(58, 1276, `Longest active days: ${Math.max(0, ...days.map((day) => day.contributionCount))}`, 11, colors.muted);
+  txt(58, 1276, `Longest streak: ${longestStreak} days`, 11, colors.muted);
 
   heading(50, 1360, 'FEATURED PROJECTS', 'Open a project below to explore the code');
   projects.forEach((repo, index) => {
