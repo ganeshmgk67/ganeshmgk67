@@ -53,7 +53,7 @@ for (const result of languageResults) {
   for (const [name, bytes] of Object.entries(result.counts)) languages[name] = (languages[name] ?? 0) + bytes;
 }
 const languageList = Object.entries(languages).sort((a, b) => b[1] - a[1]).slice(0, 6);
-const languageTotal = languageList.reduce((total, [, bytes]) => total + bytes, 0) || 1;
+const languageTotal = Object.values(languages).reduce((total, bytes) => total + bytes, 0) || 1;
 const totalStars = publicRepos.reduce((total, repo) => total + repo.stargazers_count, 0);
 const preferredProjects = [
   'Smart-Library-seat-allocation-platform',
@@ -93,11 +93,11 @@ function render(themeName, colors) {
   txt(300, 116, 'HELLO, I’M', 15, colors.aqua, 700, 'letter-spacing="4"');
   txt(300, 180, 'GaneshKumar', 52, colors.pink, 700, 'class="accent"');
   txt(302, 218, 'Developer · building useful web applications', 20, colors.fg, 500);
-  txt(302, 252, 'India  /  Open to learning, building & collaborating', 14, colors.muted, 400);
+  txt(302, 252, 'Learning, building & collaborating', 14, colors.muted, 400);
   txt(58, 341, 'ABOUT', 23, colors.fg, 700); txt(948, 341, 'A little about what I build', 12, colors.muted, 400, 'text-anchor="end"');
   card(28, 365, 944, 86, 0.2);
   txt(54, 402, 'I build practical software across web apps, booking flows and library tools.', 17, colors.fg, 500);
-  txt(54, 430, 'Recent work also includes test automation, feedback analytics and accessible interfaces.', 16, colors.muted, 400);
+  txt(54, 430, 'Recent work also includes test automation and feedback analytics.', 16, colors.muted, 400);
 
   heading(50, 500, 'GITHUB IN THIS YEAR', `${today.getUTCFullYear()} · public activity`);
   const metrics = [
