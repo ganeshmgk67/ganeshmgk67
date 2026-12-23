@@ -54,19 +54,19 @@
 <text x="948" y="842" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end">Share of detected code</text>
 <path d="M50 857 H948" stroke="#302033" stroke-width="1"/>
 <text x="52" y="890" fill="#fff0f8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" >HTML</text>
-<rect x="210" y="876" width="650" height="13" rx="7" fill="#302033"/><rect class="bar" x="210" y="876" width="234.60335781741867" height="13" rx="7" fill="#ff3ca6" style="animation-delay:0s"/>
+<rect x="210" y="876" width="650" height="13" rx="7" fill="#302033"/><rect class="bar" x="210" y="876" width="233.25854545376723" height="13" rx="7" fill="#ff3ca6" style="animation-delay:0s"/>
 <text x="940" y="889" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">36%</text>
 <text x="52" y="924" fill="#fff0f8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" >JavaScript</text>
-<rect x="210" y="910" width="650" height="13" rx="7" fill="#302033"/><rect class="bar" x="210" y="910" width="138.31094788387549" height="13" rx="7" fill="#65f5e3" style="animation-delay:0.15s"/>
-<text x="940" y="923" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">21%</text>
+<rect x="210" y="910" width="650" height="13" rx="7" fill="#302033"/><rect class="bar" x="210" y="910" width="141.2440933001759" height="13" rx="7" fill="#65f5e3" style="animation-delay:0.15s"/>
+<text x="940" y="923" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">22%</text>
 <text x="52" y="958" fill="#fff0f8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" >TypeScript</text>
-<rect x="210" y="944" width="650" height="13" rx="7" fill="#302033"/><rect class="bar" x="210" y="944" width="102.29975515914656" height="13" rx="7" fill="#ff3ca6" style="animation-delay:0.3s"/>
+<rect x="210" y="944" width="650" height="13" rx="7" fill="#302033"/><rect class="bar" x="210" y="944" width="101.71334421935258" height="13" rx="7" fill="#ff3ca6" style="animation-delay:0.3s"/>
 <text x="940" y="957" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">16%</text>
 <text x="52" y="992" fill="#fff0f8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" >CSS</text>
-<rect x="210" y="978" width="650" height="13" rx="7" fill="#302033"/><rect class="bar" x="210" y="978" width="68.70863938440014" height="13" rx="7" fill="#65f5e3" style="animation-delay:0.44999999999999996s"/>
+<rect x="210" y="978" width="650" height="13" rx="7" fill="#302033"/><rect class="bar" x="210" y="978" width="68.31478215834235" height="13" rx="7" fill="#65f5e3" style="animation-delay:0.44999999999999996s"/>
 <text x="940" y="991" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">11%</text>
 <text x="52" y="1026" fill="#fff0f8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" >Java</text>
-<rect x="210" y="1012" width="650" height="13" rx="7" fill="#302033"/><rect class="bar" x="210" y="1012" width="54.77894368660371" height="13" rx="7" fill="#ff3ca6" style="animation-delay:0.6s"/>
+<rect x="210" y="1012" width="650" height="13" rx="7" fill="#302033"/><rect class="bar" x="210" y="1012" width="54.4649353901204" height="13" rx="7" fill="#ff3ca6" style="animation-delay:0.6s"/>
 <text x="940" y="1025" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">8%</text>
 <text x="50" y="1080" fill="#fff0f8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" >CONTRIBUTIONS</text>
 <text x="948" y="1080" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end">71 contributions · 2026</text>
@@ -428,6 +428,7 @@
 <rect x="822" y="1132" width="10" height="10" rx="2" fill="#302033" opacity="0.72" class="" style="animation-delay:1.2750000000000001s"><title>0 contributions on 2026-12-20</title></rect>
 <rect x="822" y="1146" width="10" height="10" rx="2" fill="#302033" opacity="0.72" class="" style="animation-delay:1.2750000000000001s"><title>0 contributions on 2026-12-21</title></rect>
 <rect x="822" y="1160" width="10" height="10" rx="2" fill="#bd2d83" opacity="0.9" class="accent" style="animation-delay:1.2750000000000001s"><title>6 contributions on 2026-12-22</title></rect>
+<rect x="822" y="1174" width="10" height="10" rx="2" fill="#302033" opacity="0.72" class="" style="animation-delay:1.2750000000000001s"><title>0 contributions on 2026-12-23</title></rect>
 <text x="58" y="1150" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" >Mon</text>
 <text x="58" y="1192" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" >Wed</text>
 <text x="58" y="1234" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" >Fri</text>
@@ -453,5 +454,5 @@
 <text x="528" y="1591" fill="#65f5e3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" >★ 0   ·   HTML</text>
 <path d="M50 1635 H950" stroke="#302033" stroke-width="1"/>
 <text x="50" y="1672" fill="#ff3ca6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" class="accent">Thanks for stopping by.</text>
-<text x="950" y="1672" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end">Updated 2026-12-22 · dark mode</text>
+<text x="950" y="1672" fill="#c5a9bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end">Updated 2026-12-23 · dark mode</text>
 </svg>
